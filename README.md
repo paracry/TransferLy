@@ -80,4 +80,4 @@ Camera scanning needs a secure page (HTTPS, or localhost), which GitHub Pages pr
 
 ## Author
 
-Built by **Ashish Rai**.
+Built by **Ashu**.
